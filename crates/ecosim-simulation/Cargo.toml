@@ -1,0 +1,7 @@
+[package]
+name = "ecosim-simulation"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ecosim-core = { path = "../ecosim-core" }
